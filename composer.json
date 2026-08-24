@@ -1,0 +1,21 @@
+{
+  "name": "websonette/utils",
+  "description": "Dependency-light PHP utilities for text, numbers, URLs, dates, and time.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "Websonette\\Utils\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "composer validate --strict"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}
+
